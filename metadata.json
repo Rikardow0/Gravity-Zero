@@ -1,0 +1,8 @@
+{
+  "name": "Gravity Zero — Entrenamiento",
+  "description": "App de rutinas físicas, circuito, nutrición y calorías con diseño de carpa de circo. Separada de Grimorio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
